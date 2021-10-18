@@ -1,0 +1,21 @@
+user: {
+  id (INT), 
+  username (VARCHAR),
+  avatar (VARCHAR),
+  createdAt (DATETIME),
+  editedAt (DATETIME),
+}
+
+food: {
+  id (INT),
+  userId (INT),
+  photoId (INT),
+  name (VARCHAR),
+  servingUnit (VARCHAR),
+  servingSize (INT),
+  calories (INT),
+  fat (INT),
+  carb (INT),
+  protein (INT)
+}
+
