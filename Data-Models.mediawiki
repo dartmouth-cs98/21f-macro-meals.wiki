@@ -3,19 +3,25 @@ user: {
   username (VARCHAR),
   avatar (VARCHAR),
   createdAt (DATETIME),
-  editedAt (DATETIME),
+  editedAt (DATETIME)
 }
 
 food: {
   id (INT),
-  userId (INT),
-  photoId (INT),
   name (VARCHAR),
   servingUnit (VARCHAR),
-  servingSize (INT),
+  servingSize (FLOAT),
   calories (INT),
   fat (INT),
   carb (INT),
   protein (INT)
 }
 
+foodImage: {
+  id (INT),
+  userId (INT),
+  foodId (INT),
+  photoId (INT),
+  servings (FLOAT),
+  createdAt (DATETIME)
+}
